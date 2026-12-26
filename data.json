@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:26:16-07:00",
+  "updated": "2026-12-26T16:42:01-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -253,6 +253,28 @@
         "sources": [
           "website",
           "weather"
+        ]
+      }
+    },
+    {
+      "id": "polaroid-blur-icebox-2026",
+      "title": "Polaroid Blur at The IceBox Grill",
+      "what": "Polaroid Blur plays the outdoor patio stage at The IceBox Grill in Ivins, rescheduled from December 21. Hot cocoa available, all ages.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sumacutah.org/",
+      "marker": 8,
+      "interests": [
+        "free",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-26": "from 6:30 p.m. to 8:30 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T16:42:01-07:00",
+        "sources": [
+          "website"
         ]
       }
     }
