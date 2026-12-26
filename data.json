@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:16:56-07:00",
+  "updated": "2026-12-26T15:26:16-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -22,7 +22,14 @@
         "when": "Every evening through New Year’s Day"
       },
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
-      "price": "It’s free."
+      "price": "It’s free.",
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
     },
     {
       "id": "red-hills-lights",
@@ -45,7 +52,209 @@
         "when": "Every night until 10 through December 31st"
       },
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
-      "price": "It’s free."
+      "price": "It’s free.",
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "christmas-on-the-farm-2026",
+      "title": "Christmas on The Farm in Hurricane",
+      "what": "the farm in Hurricane has Christmas lights, music, tractor rides, slides and photo spots. Book your date online, no tickets at the door, and hours vary by day.",
+      "price": "Tickets are booked online only. Check the farm page for the price for your date.",
+      "cost": "Book online",
+      "url": "https://thefarmzion.com/",
+      "marker": 11,
+      "venue": {
+        "lat": 37.1281,
+        "lon": -113.3124
+      },
+      "interests": [
+        "lights",
+        "parties"
+      ],
+      "dates": {
+        "2026-12-26": "from 10 a.m., hours vary by day",
+        "2026-12-28": "from 10 a.m., hours vary by day",
+        "2026-12-29": "from 10 a.m., hours vary by day",
+        "2026-12-30": "from 10 a.m., hours vary by day"
+      },
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "rastelli-circus-cedar-city-2026",
+      "title": "Rastelli Circus Christmas Spectacular in Cedar City",
+      "what": "an indoor Christmas circus at Cross Hollow Arena in Cedar City. The box office opens one hour before each show.",
+      "price": "Box office general admission is $25 for adults and $18 for children, with preferred and VIP seats up to $40. Children 2 and under are free.",
+      "cost": "$18-$40",
+      "url": "https://rastellicircus.com/sh-events/sun-dec-27-cedar-city-ut-200-pm/",
+      "marker": 57,
+      "venue": {
+        "lat": 37.65426,
+        "lon": -113.08138
+      },
+      "interests": [
+        "plays",
+        "parties"
+      ],
+      "dates": {
+        "2026-12-26": "at 3 p.m. and 6 p.m.",
+        "2026-12-27": "at 2 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "noon-day-drop-2026",
+      "title": "Noon Day Drop at the St. George Children's Museum",
+      "what": "a New Year's Eve countdown for kids in St. George, with crafts, games, music, dancing and a balloon drop at noon.",
+      "price": "Tickets are $10, or $5 for museum members.",
+      "cost": "$5-$10",
+      "url": "https://www.sgchildrensmuseum.org/admission/events/",
+      "marker": 8,
+      "venue": {
+        "lat": 37.10683,
+        "lon": -113.58378
+      },
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
+      },
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "springdale-nye-2026",
+      "title": "New Year's Eve Celebration in Springdale",
+      "what": "Springdale rings in the new year at the Canyon Community Center with line dancing at 6, a catered dinner at 7 and live entertainment at 7:30.",
+      "price": "The town page does not list a price. Check before you go.",
+      "cost": "Check town page",
+      "url": "https://www.springdale.utah.gov/260/Zion-Joy-to-the-World",
+      "marker": 16,
+      "venue": {
+        "lat": 37.19539,
+        "lon": -112.99833
+      },
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "brian-head-nye-2026",
+      "title": "New Year's Eve torchlight parade and fireworks at Brian Head",
+      "what": "a torchlight parade comes down toward the Giant Steps base at Brian Head, then fireworks at about 6:30. Best viewing is from the Giant Steps patio.",
+      "price": "It’s free to watch.",
+      "cost": "Free",
+      "url": "https://www.brianhead.com/event/new-years-eve-torchlight-parade-fireworks/",
+      "marker": 65,
+      "venue": {
+        "lat": 37.69272,
+        "lon": -112.84958
+      },
+      "interests": [
+        "free",
+        "parties",
+        "lights"
+      ],
+      "dates": {
+        "2026-12-31": "from 6 p.m. to 7 p.m., fireworks at about 6:30 p.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "washington-city-fireworks-2026",
+      "title": "Washington City New Year's Eve fireworks",
+      "what": "Washington City puts on a fireworks show launched from the baseball and softball complex. Watch from the community center parking lot or the softball complex. The community center building is closed that night.",
+      "price": "It’s free.",
+      "cost": "Free",
+      "url": "https://simplystgeorge.com/guides/new-years-eve-st-george/",
+      "marker": 13,
+      "venue": {
+        "lat": 37.13598,
+        "lon": -113.50164
+      },
+      "interests": [
+        "free",
+        "parties",
+        "lights"
+      ],
+      "dates": {
+        "2026-12-31": "at 10 p.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "tuacahn-saturday-market-2027-01-02",
+      "title": "Tuacahn Saturday Market in Ivins",
+      "what": "an outdoor market in the red rock canyon at Tuacahn in Ivins, with local artwork, crafts, food and free entertainment. It runs weather permitting.",
+      "price": "Admission and live entertainment are free.",
+      "cost": "Free",
+      "url": "https://www.tuacahn.org/saturday-market/",
+      "marker": 8,
+      "venue": {
+        "lat": 37.19055,
+        "lon": -113.65913
+      },
+      "interests": [
+        "free",
+        "sales",
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-02": "from 10 a.m. to 2 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T15:26:16-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
     }
   ],
   "pictures": [
