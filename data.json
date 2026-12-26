@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-26T18:28:42.647Z",
+  "happenings": [
+    {
+      "id": "temple-lights",
+      "photo": "temple",
+      "cost": "Free",
+      "url": "https://churchofjesuschrist.org/temples/details/st.-george-utah-temple",
+      "title": "St. George Temple Christmas lights",
+      "marker": 8,
+      "venue": {
+        "lat": 37.1013,
+        "lon": -113.578
+      },
+      "interests": [
+        "free",
+        "lights"
+      ],
+      "daily": {
+        "from": "2026-12-09",
+        "to": "2027-01-01",
+        "when": "Every evening through New Year’s Day"
+      },
+      "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
+      "price": "It’s free."
+    },
+    {
+      "id": "red-hills-lights",
+      "photo": "desertGarden",
+      "cost": "Free",
+      "url": "https://www.ksl.com/events/details/593975",
+      "title": "Holiday lights at Red Hills Desert Garden",
+      "marker": 10,
+      "venue": {
+        "lat": 37.1139,
+        "lon": -113.5745
+      },
+      "interests": [
+        "free",
+        "lights"
+      ],
+      "daily": {
+        "from": "2026-12-09",
+        "to": "2026-12-31",
+        "when": "Every night until 10 through December 31st"
+      },
+      "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
+      "price": "It’s free."
+    }
+  ],
+  "pictures": [
+    {
+      "id": "kolob",
+      "file": "images/kolob.jpg",
+      "caption": "Kolob Canyons, Zion",
+      "credit": "Michael Gäbler, CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kolob_Canyons_part_of_Zion_National_Park.JPG",
+      "story": "Kolob Canyons"
+    },
+    {
+      "id": "temple",
+      "file": "images/temple.jpg",
+      "caption": "St. George Temple",
+      "credit": "Jrozwado, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:St_George,_UT_-_St_George_Temple_(2).jpg",
+      "story": "Two temples in St. George"
+    },
+    {
+      "id": "cottonMill",
+      "file": "images/cotton-mill.jpg",
+      "caption": "The old cotton mill, historic photo",
+      "credit": "George A. Grant, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_abandoned_cotton_mill_at_Washington,_Utah._-_NARA_-_520415.jpg",
+      "story": "The cotton mill town"
+    },
+    {
+      "id": "desertGarden",
+      "file": "images/desert-garden.jpg",
+      "caption": "Red Hills Desert Garden by day",
+      "credit": "Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_Hills_Desert_Garden_kz01.jpg"
+    }
+  ],
+  "favorites": []
+}
