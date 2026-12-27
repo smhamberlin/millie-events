@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:37:52-07:00",
+  "updated": "2026-12-27T10:24:05-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,7 +24,7 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -54,7 +54,7 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "news",
           "weather"
@@ -84,7 +84,7 @@
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -111,7 +111,7 @@
         "2026-12-27": "at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -136,7 +136,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -162,7 +162,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -190,7 +190,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -219,7 +219,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "news",
           "weather"
@@ -247,7 +247,7 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -272,7 +272,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -295,7 +295,7 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -316,7 +316,7 @@
         "2026-12-31": "from noon to 6:30 p.m., balloon drop at 6 p.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -338,7 +338,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -361,7 +361,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -383,7 +383,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -405,10 +405,9 @@
         "2026-12-30": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
-          "website",
-          "city calendar"
+          "website"
         ]
       }
     },
@@ -429,7 +428,7 @@
         "2026-12-31": "from 9:30 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -450,10 +449,9 @@
         "2026-12-31": "from 8 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
-          "website",
-          "city calendar"
+          "website"
         ]
       }
     },
@@ -472,7 +470,7 @@
         "2026-12-31": "from 8 p.m. to 1 a.m."
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
@@ -494,7 +492,7 @@
         "2026-12-31": "from 7 p.m. to 10 p.m., open mic until midnight"
       },
       "checked": {
-        "at": "2026-12-27T09:37:52-07:00",
+        "at": "2026-12-27T10:24:05-07:00",
         "sources": [
           "website"
         ]
