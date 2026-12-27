@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:22:18-07:00",
+  "updated": "2026-12-26T22:23:05-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -54,9 +54,9 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
-          "website",
+          "news",
           "weather"
         ]
       }
@@ -84,7 +84,7 @@
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -111,7 +111,7 @@
         "2026-12-27": "at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website"
         ]
@@ -136,7 +136,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website"
         ]
@@ -162,7 +162,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -191,7 +191,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -220,9 +220,9 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
-          "website",
+          "news",
           "weather"
         ]
       }
@@ -248,7 +248,7 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -273,7 +273,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -296,9 +296,9 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
-          "website"
+          "news"
         ]
       }
     },
@@ -339,7 +339,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
@@ -362,10 +362,54 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-26T22:23:05-07:00",
         "sources": [
           "website",
           "weather"
+        ]
+      }
+    },
+    {
+      "id": "docutah-bedrock-kayenta-2027",
+      "title": "DOCUTAH Presents: Bedrock in Ivins",
+      "what": "a documentary screening at the Center for the Arts at Kayenta in Ivins, part of First Fridays at Kayenta.",
+      "price": "Tickets are $12.",
+      "cost": "$12",
+      "url": "https://kayentaarts.org/performing-arts-season/",
+      "marker": 8,
+      "interests": [
+        "plays"
+      ],
+      "dates": {
+        "2027-01-01": "at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T22:23:05-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "big-iron-swing-dance-2026-12-30",
+      "title": "Big Iron Country Swing Dance in Cedar City",
+      "what": "country swing dancing at The Venue in Cedar City, with dance instruction from 8 to 9 and open dancing after.",
+      "price": "Admission is $5 during instruction and $7 after 9.",
+      "cost": "$5-$7",
+      "url": "https://435locals.com/event/big-iron-country-swing-dance-5/",
+      "marker": 57,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-30": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T22:23:05-07:00",
+        "sources": [
+          "website",
+          "city calendar"
         ]
       }
     }
