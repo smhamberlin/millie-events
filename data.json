@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:22:51-07:00",
+  "updated": "2026-12-26T18:22:56-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,7 +24,7 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
@@ -54,7 +54,7 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
@@ -85,7 +85,7 @@
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
@@ -113,7 +113,7 @@
         "2026-12-27": "at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website"
         ]
@@ -138,7 +138,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website"
         ]
@@ -164,7 +164,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
@@ -193,7 +193,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
@@ -222,7 +222,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
@@ -250,12 +250,13 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
         ]
-      }
+      },
+      "update": "Weather situation, check before you go."
     },
     {
       "id": "polaroid-blur-icebox-2026",
@@ -273,7 +274,31 @@
         "2026-12-26": "from 6:30 p.m. to 8:30 p.m."
       },
       "checked": {
-        "at": "2026-12-26T17:22:51-07:00",
+        "at": "2026-12-26T18:22:56-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "black-desert-drone-2026",
+      "title": "New Year's Eve drone show at Black Desert Resort",
+      "what": "a drone show lights up the sky over Black Desert Resort in Ivins on New Year's Eve. Best viewing is from Basalt, the Latitude patio and the pool deck.",
+      "price": "Check the resort page before you go.",
+      "cost": "Check resort page",
+      "url": "https://www.blackdesertresort.com/blog/perfect-holiday-escape-awaits-southern-utah",
+      "marker": 8,
+      "interests": [
+        "lights",
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "at 8 p.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-26T18:22:56-07:00",
         "sources": [
           "website",
           "weather"
