@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:24:05-07:00",
+  "updated": "2026-12-27T12:01:23-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,7 +24,7 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
@@ -54,7 +54,7 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "news",
           "weather"
@@ -84,12 +84,13 @@
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
         ]
-      }
+      },
+      "update": "Weather situation, check before you go."
     },
     {
       "id": "rastelli-circus-cedar-city-2026",
@@ -111,7 +112,7 @@
         "2026-12-27": "at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -136,7 +137,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -162,7 +163,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -190,7 +191,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
@@ -219,7 +220,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "news",
           "weather"
@@ -247,7 +248,7 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
@@ -272,7 +273,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
@@ -295,7 +296,7 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -316,7 +317,7 @@
         "2026-12-31": "from noon to 6:30 p.m., balloon drop at 6 p.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -338,7 +339,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
@@ -361,7 +362,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website",
           "weather"
@@ -383,7 +384,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -405,7 +406,7 @@
         "2026-12-30": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -428,7 +429,7 @@
         "2026-12-31": "from 9:30 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -449,7 +450,7 @@
         "2026-12-31": "from 8 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -470,7 +471,7 @@
         "2026-12-31": "from 8 p.m. to 1 a.m."
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
         ]
@@ -492,9 +493,146 @@
         "2026-12-31": "from 7 p.m. to 10 p.m., open mic until midnight"
       },
       "checked": {
-        "at": "2026-12-27T10:24:05-07:00",
+        "at": "2026-12-27T12:01:23-07:00",
         "sources": [
           "website"
+        ]
+      }
+    },
+    {
+      "id": "lisa-mac-ancestor-square-2026-12-27",
+      "title": "Lisa Mac LV at Ancestor Square in St. George",
+      "what": "Lisa Mac LV plays Ancestor Square in downtown St. George this afternoon.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://www.bandsintown.com/c/st-george-ut/all-dates/genre/all-genres",
+      "marker": 8,
+      "interests": [
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-27": "at 3 p.m."
+      },
+      "checked": {
+        "at": "2026-12-27T12:01:23-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "toast-to-2027-hot-springs-2026",
+      "title": "Toast to 2027 at Zion Canyon Hot Springs in La Verkin",
+      "what": "ring in the new year in illuminated mineral pools at Zion Canyon Hot Springs in La Verkin, with a live DJ in the adults-only area and a complimentary midnight toast.",
+      "price": "Packages are available for all ages and for the 21 and over area, with special pricing for Washington County residents. Check the springs page for prices.",
+      "cost": "Check springs page",
+      "url": "https://435locals.com/event/toast-to-2027-at-zion-canyon-hot-springs/",
+      "marker": 16,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-31": "from 7 p.m. to 12:30 a.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-27T12:01:23-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "single-adult-dance-hurricane-2026",
+      "title": "New Year's Eve dance for single adults 36 and over in Hurricane",
+      "what": "a New Year's Eve dance in Hurricane for single adults 36 and older.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://local.churchofjesuschrist.org/en/units/us/ut/hurricane-utah-stake/events/new-year-eve-dance-single-adults-36",
+      "marker": 16,
+      "interests": [
+        "parties"
+      ],
+      "ages": "Single adults 36+",
+      "dates": {
+        "2026-12-31": "from 6 p.m. to 12:30 a.m."
+      },
+      "checked": {
+        "at": "2026-12-27T12:01:23-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "last-light-bit-spur-2026",
+      "title": "The Last Light New Year's Eve at the Bit & Spur in Springdale",
+      "what": "The Last Light plays reggae, rock and funk through midnight at the Bit & Spur saloon in Springdale.",
+      "price": "Tickets are $20 in advance.",
+      "cost": "$20",
+      "url": "https://www.tinytownsusa.com/ut/springdale/events/the-last-light-at-bit",
+      "marker": 16,
+      "interests": [
+        "concerts",
+        "parties"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2026-12-31": "from 10 p.m. to 1 a.m."
+      },
+      "checked": {
+        "at": "2026-12-27T12:01:23-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "last-chair-nye-2026",
+      "title": "New Year's Eve at the Last Chair at Brian Head",
+      "what": "the Last Chair Grill at Brian Head has live music from Muddy Boots on New Year's Eve, and everyone is welcome for the music and festivities from 9. Dinner reservations are sold out.",
+      "price": "Dinner was $100 for adults and $50 for kids 12 and under, and reservations are sold out. Check the resort page before you go for the music.",
+      "cost": "Dinner sold out",
+      "url": "https://www.brianhead.com/event/new-years-eve-celebration-the-last-chair/",
+      "marker": 65,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-31": "live music from 9 p.m. to 1 a.m., dinner sold out"
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-27T12:01:23-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "last-chair-live-music-2027-01-01",
+      "title": "Live music at the Last Chair at Brian Head",
+      "what": "Mark Boggs plays live music at Last Chair Grill & Brews in Giant Steps Lodge at Brian Head on New Year's Day.",
+      "price": "The resort page does not list a cover. Check before you go.",
+      "cost": "Check resort page",
+      "url": "https://www.brianhead.com/event/live-music-last-chair-january-1/",
+      "marker": 65,
+      "interests": [
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-01": "from 5:30 p.m. to 8:30 p.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-27T12:01:23-07:00",
+        "sources": [
+          "website",
+          "weather"
         ]
       }
     }
