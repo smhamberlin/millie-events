@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:23:05-07:00",
+  "updated": "2026-12-27T09:37:52-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,7 +24,7 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -54,7 +54,7 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "news",
           "weather"
@@ -84,7 +84,7 @@
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -111,7 +111,7 @@
         "2026-12-27": "at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website"
         ]
@@ -136,7 +136,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website"
         ]
@@ -162,10 +162,9 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
-          "website",
-          "weather"
+          "website"
         ]
       }
     },
@@ -191,7 +190,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -220,7 +219,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "news",
           "weather"
@@ -248,7 +247,7 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -273,7 +272,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -296,9 +295,9 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
-          "news"
+          "website"
         ]
       }
     },
@@ -317,7 +316,7 @@
         "2026-12-31": "from noon to 6:30 p.m., balloon drop at 6 p.m."
       },
       "checked": {
-        "at": "2026-12-26T21:22:18-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website"
         ]
@@ -339,7 +338,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -362,7 +361,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "weather"
@@ -384,7 +383,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website"
         ]
@@ -406,10 +405,98 @@
         "2026-12-30": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-26T22:23:05-07:00",
+        "at": "2026-12-27T09:37:52-07:00",
         "sources": [
           "website",
           "city calendar"
+        ]
+      }
+    },
+    {
+      "id": "midnight-glow-2026",
+      "title": "Midnight Glow high school New Year's Eve party in St. George",
+      "what": "a neon New Year's Eve party for high school students at Black Hill Event Venue in St. George, with a live DJ, dancing and a midnight cash balloon drop. Bring your high school student ID.",
+      "price": "Tickets are $35, $45 with food, or $80 for VIP.",
+      "cost": "$35-$80",
+      "url": "https://435locals.com/event/midnight-glow/",
+      "marker": 6,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "ages": "High school",
+      "dates": {
+        "2026-12-31": "from 9:30 p.m. to 12:30 a.m."
+      },
+      "checked": {
+        "at": "2026-12-27T09:37:52-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "pickle-play-nye-2026",
+      "title": "New Year's Eve Bash at Pickle & Play in Cedar City",
+      "what": "a back to the '80s New Year's Eve bash in Cedar City with mini golf, pickleball challenges, a roller skating rink and prizes.",
+      "price": "Admission is $25 per person, or $125 for a family of six.",
+      "cost": "$25",
+      "url": "https://visitcedarcity.com/event/new-years-eve-bash-pickle-%26-play/2417/",
+      "marker": 57,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from 8 p.m. to 12:30 a.m."
+      },
+      "checked": {
+        "at": "2026-12-27T09:37:52-07:00",
+        "sources": [
+          "website",
+          "city calendar"
+        ]
+      }
+    },
+    {
+      "id": "masquerade-nye-cedar-city-2026",
+      "title": "Masquerade New Year's Eve Party in Cedar City",
+      "what": "a masquerade New Year's Eve party in downtown Cedar City. Come dressed and masked to ring in the new year.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/masquerade-new-year-eve-party/",
+      "marker": 59,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from 8 p.m. to 1 a.m."
+      },
+      "checked": {
+        "at": "2026-12-27T09:37:52-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "runaway-fire-nye-2026",
+      "title": "Runaway Fire New Year's Eve at The Roadhouse BBQ in Enoch",
+      "what": "Runaway Fire plays an early New Year's Eve celebration at The Roadhouse BBQ in Enoch until the ball drops in New York at 10, then open mic and jam until midnight. A full BBQ buffet is included.",
+      "price": "Early bird tickets were $25 before December 20, buffet included. Check the current price before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/runaway-fire-at-the-roadhouse-bbq/",
+      "marker": 62,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-31": "from 7 p.m. to 10 p.m., open mic until midnight"
+      },
+      "checked": {
+        "at": "2026-12-27T09:37:52-07:00",
+        "sources": [
+          "website"
         ]
       }
     }
