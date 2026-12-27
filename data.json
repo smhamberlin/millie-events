@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:22:43-07:00",
+  "updated": "2026-12-26T21:22:18-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,7 +24,7 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -54,7 +54,7 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -78,14 +78,13 @@
         "parties"
       ],
       "dates": {
-        "2026-12-26": "from 10 a.m., hours vary by day",
         "2026-12-28": "from 10 a.m., hours vary by day",
         "2026-12-29": "from 10 a.m., hours vary by day",
         "2026-12-30": "from 10 a.m., hours vary by day",
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -109,11 +108,10 @@
         "parties"
       ],
       "dates": {
-        "2026-12-26": "at 3 p.m. and 6 p.m.",
         "2026-12-27": "at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website"
         ]
@@ -138,7 +136,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website"
         ]
@@ -164,7 +162,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -193,7 +191,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -222,7 +220,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -250,36 +248,13 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
         ]
       },
       "update": "Weather situation, check before you go."
-    },
-    {
-      "id": "polaroid-blur-icebox-2026",
-      "title": "Polaroid Blur at The IceBox Grill",
-      "what": "Polaroid Blur plays the outdoor patio stage at The IceBox Grill in Ivins, rescheduled from December 21. Hot cocoa available, all ages.",
-      "price": "It's free.",
-      "cost": "Free",
-      "url": "https://sumacutah.org/",
-      "marker": 8,
-      "interests": [
-        "free",
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-26": "from 6:30 p.m. to 8:30 p.m."
-      },
-      "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
-        "sources": [
-          "website",
-          "weather"
-        ]
-      }
     },
     {
       "id": "black-desert-drone-2026",
@@ -298,7 +273,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website",
           "weather"
@@ -321,9 +296,76 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-26T20:22:43-07:00",
+        "at": "2026-12-26T21:22:18-07:00",
         "sources": [
           "website"
+        ]
+      }
+    },
+    {
+      "id": "classic-skating-kids-balloon-drop-2026",
+      "title": "Kids Early New Year's Eve Balloon Drop in St. George",
+      "what": "kids get unlimited skating, mini golf and face painting at Classic Skating in St. George, with a balloon drop full of prizes at 6.",
+      "price": "Ticket prices go up as they sell. Check the skating page for the current price.",
+      "cost": "Check skating page",
+      "url": "https://www.skatetherinq.com/upcoming-events",
+      "marker": 6,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from noon to 6:30 p.m., balloon drop at 6 p.m."
+      },
+      "checked": {
+        "at": "2026-12-26T21:22:18-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "sand-hollow-sunrise-stroll-2027",
+      "title": "Sunrise Stroll at Sand Hollow State Park",
+      "what": "an easy 2.15 mile New Year walk across the western dam at Sand Hollow near Hurricane, with free coffee, hot cocoa and pastries. Bring your own cup.",
+      "price": "The event itself is free; park entry is required.",
+      "cost": "Free, park entry required",
+      "url": "https://stateparks.utah.gov/event/sunrise-stroll/",
+      "marker": 16,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-01": "from 7:30 a.m. to 9:30 a.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-26T21:22:18-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "snow-canyon-first-day-roll-stroll-2027",
+      "title": "First Day Roll & Stroll at Snow Canyon",
+      "what": "an ADA accessible New Year hike on the Tortoise Walk at Snow Canyon State Park in Ivins, starting at the Upper Galoot Picnic Area.",
+      "price": "Standard park entrance fees are $15 to $20.",
+      "cost": "$15-$20",
+      "url": "https://stateparks.utah.gov/event/first-day-roll-stroll/",
+      "marker": 8,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-01": "from 11 a.m. to 1 p.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2026-12-26T21:22:18-07:00",
+        "sources": [
+          "website",
+          "weather"
         ]
       }
     }
