@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:04:43-07:00",
+  "updated": "2026-12-28T07:02:31-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,12 +24,12 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
-          "website",
           "weather"
         ]
-      }
+      },
+      "update": "Weather situation, check before you go."
     },
     {
       "id": "red-hills-lights",
@@ -54,12 +54,13 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
-          "news",
+          "website",
           "weather"
         ]
-      }
+      },
+      "update": "Weather situation, check before you go."
     },
     {
       "id": "christmas-on-the-farm-2026",
@@ -84,39 +85,13 @@
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
         ]
       },
       "update": "Weather situation, check before you go."
-    },
-    {
-      "id": "rastelli-circus-cedar-city-2026",
-      "title": "Rastelli Circus Christmas Spectacular in Cedar City",
-      "what": "an indoor Christmas circus at Cross Hollow Arena in Cedar City. The box office opens one hour before each show.",
-      "price": "Box office general admission is $25 for adults and $18 for children, with preferred and VIP seats up to $40. Children 2 and under are free.",
-      "cost": "$18-$40",
-      "url": "https://rastellicircus.com/sh-events/sun-dec-27-cedar-city-ut-200-pm/",
-      "marker": 57,
-      "venue": {
-        "lat": 37.65426,
-        "lon": -113.08138
-      },
-      "interests": [
-        "plays",
-        "parties"
-      ],
-      "dates": {
-        "2026-12-27": "at 2 p.m."
-      },
-      "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
-        "sources": [
-          "website"
-        ]
-      }
     },
     {
       "id": "noon-day-drop-2026",
@@ -137,7 +112,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -163,7 +138,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -191,7 +166,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -220,9 +195,9 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
-          "news",
+          "website",
           "weather"
         ]
       }
@@ -248,7 +223,7 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -273,7 +248,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -339,7 +314,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -362,7 +337,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -384,7 +359,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -406,7 +381,7 @@
         "2026-12-30": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -429,7 +404,7 @@
         "2026-12-31": "from 9:30 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -450,7 +425,7 @@
         "2026-12-31": "from 8 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -493,28 +468,7 @@
         "2026-12-31": "from 7 p.m. to 10 p.m., open mic until midnight"
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "lisa-mac-ancestor-square-2026-12-27",
-      "title": "Lisa Mac LV at Ancestor Square in St. George",
-      "what": "Lisa Mac LV plays Ancestor Square in downtown St. George this afternoon.",
-      "price": "The listing does not list a price. Check before you go.",
-      "cost": "Check listing",
-      "url": "https://www.bandsintown.com/c/st-george-ut/all-dates/genre/all-genres",
-      "marker": 8,
-      "interests": [
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-27": "at 3 p.m."
-      },
-      "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -537,7 +491,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -583,7 +537,7 @@
         "2026-12-31": "from 10 p.m. to 1 a.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website"
         ]
@@ -606,7 +560,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
@@ -629,10 +583,262 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-28T07:02:31-07:00",
         "sources": [
           "website",
           "weather"
+        ]
+      }
+    },
+    {
+      "id": "live-nativity-farm-hurricane-2026",
+      "title": "Live Nativity at The Farm in Hurricane",
+      "what": "a live Nativity at The Farm in Hurricane, with evening entry times. Book online, separate from Christmas on The Farm.",
+      "price": "Donation based, give what you can. Book online.",
+      "cost": "Donation",
+      "url": "https://sgwom.com/events/live-nativity-at-the-farm-in-hurricane-2026/",
+      "marker": 16,
+      "interests": [
+        "lights",
+        "parties"
+      ],
+      "dates": {
+        "2026-12-28": "entry times 5:45, 6:45, 7:45 and 8:45 p.m.",
+        "2026-12-29": "entry times 5:45, 6:45, 7:45 and 8:45 p.m.",
+        "2026-12-30": "entry times 5:45, 6:45, 7:45 and 8:45 p.m.",
+        "2026-12-31": "entry times 5:45, 6:45, 7:45 and 8:45 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "bowmans-family-movie-night-2026-12-30",
+      "title": "Bowman's Wednesdays Family Movie Night in Cedar City",
+      "what": "a family movie on the patio at Bowman's Cowboy Kitchen in Cedar City. The title changes weekly.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://visitcedarcity.com/event/bowmans-wednesdays-family-movie-night/1547/",
+      "marker": 59,
+      "interests": [
+        "plays",
+        "parties"
+      ],
+      "dates": {
+        "2026-12-30": "at 4 p.m. and 6 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "confetti-kids-new-years-twilight-2026",
+      "title": "New Year's Twilight at Confetti Kids Club in St. George",
+      "what": "a glow party for kids at Confetti Kids Club in St. George, with glow games, playground fun and a confetti countdown. Each child gets a confetti popper.",
+      "price": "Tickets are $20, $15 for siblings and members, or $25 at the door.",
+      "cost": "$15-$25",
+      "url": "https://www.instagram.com/reel/DhInAosKG9A/",
+      "marker": 8,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from 6 p.m. to 8 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "Instagram"
+        ]
+      }
+    },
+    {
+      "id": "hidden-springs-family-nye-2026",
+      "title": "Hidden Springs Family New Year's Eve Party in Ivins",
+      "what": "a family New Year's Eve party at Hidden Springs RV Resort in Ivins, with music, food trucks, train rides and an early countdown.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://thingstodoinutah.com/new-years-eve/",
+      "marker": 8,
+      "interests": [
+        "free",
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from 7 p.m. to 9 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "noon-years-legacy-village-2026",
+      "title": "Noon Years at Legacy Village in St. George",
+      "what": "a noon countdown at Legacy Village in St. George, with music, refreshments and treats. Everyone is welcome.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/noon-years-at-legacy-village/",
+      "marker": 6,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-31": "from noon to 1 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "masquerade-ball-pecan-valley-2026",
+      "title": "New Year's Eve Masquerade Ball in Hurricane",
+      "what": "a masquerade ball at Pecan Valley Resort in Hurricane, with a DJ, appetizers and sparkling cider at midnight.",
+      "price": "Tickets are $80 per person or $150 per couple.",
+      "cost": "$80-$150",
+      "url": "https://435locals.com/event/new-years-eve-masquerade-ball/",
+      "marker": 16,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2026-12-31": "from 9:30 p.m. to 1 a.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website"
+        ]
+      },
+      "ages": "18+"
+    },
+    {
+      "id": "quail-creek-polar-plunge-2027",
+      "title": "New Year's Day Polar Plunge at Quail Creek",
+      "what": "a polar plunge at the North Boat Ramp at Quail Creek State Park near Hurricane. Registration at 11, plunge at noon, donations for the Washington County Children's Justice Center.",
+      "price": "Donations are taken for the Children's Justice Center. Check the listing before you go.",
+      "cost": "Donation",
+      "url": "https://sgwom.com/events/new-years-day-polar-plunge-at-quail-creek-2027/",
+      "marker": 16,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-01": "registration from 11 a.m., plunge at noon"
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "ages": "8+",
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "off-the-cuff-improv-2027-01-01",
+      "title": "Off the Cuff improv show in Cedar City",
+      "what": "an improv comedy show at Off The Cuff in Cedar City on New Year's Day.",
+      "price": "A $10 donation is suggested.",
+      "cost": "$10 donation",
+      "url": "https://visitcedarcity.com/event/off-the-cuff-weekly-show/1783/",
+      "marker": 57,
+      "interests": [
+        "plays",
+        "parties"
+      ],
+      "dates": {
+        "2027-01-01": "at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "cedar-city-farmers-market-2027-01-02",
+      "title": "Cedar City Farmers Market",
+      "what": "a farmers market in Cedar City on Saturday morning, back after the December 26 closure.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/cedar-city-farmers-market-2026/",
+      "marker": 59,
+      "interests": [
+        "free",
+        "sales"
+      ],
+      "dates": {
+        "2027-01-02": "from 9 a.m. to 1 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "free-movie-matinee-st-george-library-2027-01-02",
+      "title": "Free Movie Matinee at the St. George Library",
+      "what": "a free movie matinee at the St. George Library. The movie title is not posted yet.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/free-movie-matinee-at-the-st-george-library-january-2-2027/",
+      "marker": 8,
+      "interests": [
+        "free",
+        "plays"
+      ],
+      "dates": {
+        "2027-01-02": "from 2 p.m. to 4 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "roadhouse-wranglers-enoch-2027-01-02",
+      "title": "Live music at The RoadHouse BBQ in Enoch",
+      "what": "the Roadhouse Wranglers play at The RoadHouse BBQ in Enoch, with a live-band open mic after.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://visitcedarcity.com/event/live-music-at-willow-glen-resort/1503/",
+      "marker": 62,
+      "interests": [
+        "concerts",
+        "parties"
+      ],
+      "dates": {
+        "2027-01-02": "Roadhouse Wranglers at 7 p.m., open mic at 8 p.m."
+      },
+      "checked": {
+        "at": "2026-12-28T07:02:31-07:00",
+        "sources": [
+          "website"
         ]
       }
     }
