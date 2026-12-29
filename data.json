@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:59:36-07:00",
+  "updated": "2026-12-29T07:00:12-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,7 +24,7 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -55,7 +55,7 @@
       "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -80,13 +80,12 @@
         "parties"
       ],
       "dates": {
-        "2026-12-28": "from 10 a.m., hours vary by day",
         "2026-12-29": "from 10 a.m., hours vary by day",
         "2026-12-30": "from 10 a.m., hours vary by day",
         "2026-12-31": "hours vary by day, last day"
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -113,7 +112,7 @@
         "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -139,7 +138,7 @@
         "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -167,7 +166,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -196,7 +195,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -224,7 +223,7 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -249,7 +248,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -272,7 +271,7 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -293,7 +292,7 @@
         "2026-12-31": "from noon to 6:30 p.m., balloon drop at 6 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -315,7 +314,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -338,7 +337,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -360,7 +359,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -382,7 +381,7 @@
         "2026-12-30": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -405,7 +404,7 @@
         "2026-12-31": "from 9:30 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -426,7 +425,7 @@
         "2026-12-31": "from 8 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -447,7 +446,7 @@
         "2026-12-31": "from 8 p.m. to 1 a.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -469,7 +468,7 @@
         "2026-12-31": "from 7 p.m. to 10 p.m., open mic until midnight"
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -492,7 +491,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -561,7 +560,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -584,7 +583,7 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -604,13 +603,12 @@
         "parties"
       ],
       "dates": {
-        "2026-12-28": "entry times 5:45, 6:45, 7:45 and 8:45 p.m.",
         "2026-12-29": "entry times 5:45, 6:45, 7:45 and 8:45 p.m.",
         "2026-12-30": "entry times 5:45, 6:45, 7:45 and 8:45 p.m.",
         "2026-12-31": "entry times 5:45, 6:45, 7:45 and 8:45 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -634,7 +632,7 @@
         "2026-12-30": "at 4 p.m. and 6 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -700,7 +698,7 @@
         "2026-12-31": "from noon to 1 p.m."
       },
       "checked": {
-        "at": "2026-12-28T07:02:31-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -744,7 +742,7 @@
         "2027-01-01": "registration from 11 a.m., plunge at noon"
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -769,7 +767,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -791,7 +789,7 @@
         "2027-01-02": "from 9 a.m. to 1 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website",
           "weather"
@@ -815,7 +813,7 @@
         "2027-01-02": "from 2 p.m. to 4 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
@@ -837,7 +835,94 @@
         "2027-01-02": "Roadhouse Wranglers at 7 p.m., open mic at 8 p.m."
       },
       "checked": {
-        "at": "2026-12-28T11:59:36-07:00",
+        "at": "2026-12-29T07:00:12-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "bike-night-burger-theory-2026-12-29",
+      "title": "Bike Night at Burger Theory in St. George",
+      "what": "riders meet for Bike Night at Burger Theory, inside the Holiday Inn St. George Convention Center.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://sgwom.com/events/bike-night-at-burger-theory-2026/",
+      "marker": 10,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2026-12-29": "at 7 p.m."
+      },
+      "checked": {
+        "at": "2026-12-29T07:00:12-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "saints-sinners-nye-2026",
+      "title": "New Year's Eve at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George rings in the new year with music by GROOVONIX, drinks and dancing.",
+      "price": "Tickets are $30.45 to $41.84.",
+      "cost": "$30-$42",
+      "url": "https://www.eventbrite.com/e/new-years-eve-at-saints-sinners-tickets-2005718061715?aff=ebdssbcitybrowse",
+      "marker": 8,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2026-12-31": "from 7 p.m. to 1:30 a.m."
+      },
+      "checked": {
+        "at": "2026-12-29T07:00:12-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "run-it-back-saints-sinners-2027-01-02",
+      "title": "Run It Back at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George hosts Run It Back on Saturday night. The listing does not say more, so check before you go.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://allevents.in/saint-george-ut/parties",
+      "marker": 8,
+      "interests": [
+        "parties"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2027-01-02": "from 6 p.m."
+      },
+      "checked": {
+        "at": "2026-12-29T07:00:12-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "legacy-lecture-tabernacle-2027-01-04",
+      "title": "Legacy Lecture at the St. George Tabernacle",
+      "what": "the St. George Tabernacle hosts a noon lecture on then and now, a visual history of change in Washington County.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://stgeorgechamber.com/january-2027-tabernacle-events/",
+      "marker": 8,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-04": "at noon"
+      },
+      "checked": {
+        "at": "2026-12-29T07:00:12-07:00",
         "sources": [
           "website"
         ]
