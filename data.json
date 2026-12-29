@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:00:12-07:00",
+  "updated": "2026-12-29T11:58:35-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -514,7 +514,7 @@
         "2026-12-31": "from 6 p.m. to 12:30 a.m."
       },
       "checked": {
-        "at": "2026-12-27T12:01:23-07:00",
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
           "website"
         ]
@@ -653,9 +653,9 @@
         "2026-12-31": "from 6 p.m. to 8 p.m."
       },
       "checked": {
-        "at": "2026-12-28T07:02:31-07:00",
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
-          "Instagram"
+          "website"
         ]
       }
     },
@@ -675,7 +675,7 @@
         "2026-12-31": "from 7 p.m. to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-28T07:02:31-07:00",
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
           "website",
           "weather"
@@ -720,7 +720,7 @@
         "2026-12-31": "from 9:30 p.m. to 1 a.m."
       },
       "checked": {
-        "at": "2026-12-28T07:02:31-07:00",
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
           "website"
         ]
@@ -879,7 +879,7 @@
         "2026-12-31": "from 7 p.m. to 1:30 a.m."
       },
       "checked": {
-        "at": "2026-12-29T07:00:12-07:00",
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
           "website"
         ]
@@ -901,7 +901,7 @@
         "2027-01-02": "from 6 p.m."
       },
       "checked": {
-        "at": "2026-12-29T07:00:12-07:00",
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
           "website"
         ]
@@ -923,6 +923,72 @@
       },
       "checked": {
         "at": "2026-12-29T07:00:12-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "suma-first-friday-2027-01-01",
+      "title": "First Friday at the Southern Utah Museum of Art in Cedar City",
+      "what": "the Southern Utah Museum of Art in Cedar City stays open late for First Friday, with exhibitions and hands-on activities for all ages.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://visitcedarcity.com/event/suma%3a-first-friday/1688/",
+      "marker": 59,
+      "interests": [
+        "free",
+        "plays"
+      ],
+      "dates": {
+        "2027-01-01": "from 6 p.m. to 8 p.m."
+      },
+      "checked": {
+        "at": "2026-12-29T11:58:35-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "fairway-drive-christmas-trains-2027-01-05",
+      "title": "Christmas trains on Fairway Drive in Cedar City",
+      "what": "drive by the Christmas trains on Fairway Drive in Cedar City on the last listed night.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://visitcedarcity.com/event/merry-christmas-fairway-dr/2409/",
+      "marker": 59,
+      "interests": [
+        "lights"
+      ],
+      "dates": {
+        "2027-01-05": "from 6 p.m. to 9 p.m."
+      },
+      "checked": {
+        "at": "2026-12-29T11:58:35-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "voyager-lecture-kayenta-2027-01-05",
+      "title": "Voyager Lecture at Kayenta in Ivins",
+      "what": "a lecture on the peoples of the Great Basin at the Center for the Arts at Kayenta in Ivins, with a social hour before the talk.",
+      "price": "Tickets are $25.",
+      "cost": "$25",
+      "url": "https://sgwom.com/events/voyager-lecture-series-early-settlement-of-utah-with-dr-cassie-clark-2027/",
+      "marker": 8,
+      "interests": [
+        "plays"
+      ],
+      "dates": {
+        "2027-01-05": "social hour 6:30 p.m., talk at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2026-12-29T11:58:35-07:00",
         "sources": [
           "website"
         ]
