@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:58:52-07:00",
+  "updated": "2027-01-01T07:00:07-07:00",
   "happenings": [
     {
       "id": "temple-lights",
@@ -24,178 +24,13 @@
       "what": "the St. George Temple grounds are lit up for Christmas, with a narrated Nativity display. Everyone’s welcome.",
       "price": "It’s free.",
       "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website",
-          "weather"
-        ]
-      }
-    },
-    {
-      "id": "red-hills-lights",
-      "photo": "desertGarden",
-      "cost": "Free",
-      "url": "https://www.ksl.com/events/details/593975",
-      "title": "Holiday lights at Red Hills Desert Garden",
-      "marker": 10,
-      "venue": {
-        "lat": 37.1139,
-        "lon": -113.5745
-      },
-      "interests": [
-        "free",
-        "lights"
-      ],
-      "daily": {
-        "from": "2026-12-09",
-        "to": "2026-12-31",
-        "when": "Every night until 10 through December 31st"
-      },
-      "what": "the Red Hills Desert Garden in St. George has holiday lights you can walk through.",
-      "price": "It’s free.",
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website",
-          "weather"
-        ]
-      }
-    },
-    {
-      "id": "christmas-on-the-farm-2026",
-      "title": "Christmas on The Farm in Hurricane",
-      "what": "the farm in Hurricane has Christmas lights, music, tractor rides, slides and photo spots. Book your date online, no tickets at the door, and hours vary by day.",
-      "price": "Tickets are booked online only. Check the farm page for the price for your date.",
-      "cost": "Book online",
-      "url": "https://thefarmzion.com/",
-      "marker": 11,
-      "venue": {
-        "lat": 37.1281,
-        "lon": -113.3124
-      },
-      "interests": [
-        "lights",
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "hours vary by day, last day"
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website",
           "weather"
         ]
       },
       "update": "Weather situation, check before you go."
-    },
-    {
-      "id": "noon-day-drop-2026",
-      "title": "Noon Day Drop at the St. George Children's Museum",
-      "what": "a New Year's Eve countdown for kids in St. George, with crafts, games, music, dancing and a balloon drop at noon.",
-      "price": "Tickets are $10, or $5 for museum members.",
-      "cost": "$5-$10",
-      "url": "https://www.sgchildrensmuseum.org/admission/events/",
-      "marker": 8,
-      "venue": {
-        "lat": 37.10683,
-        "lon": -113.58378
-      },
-      "interests": [
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from 10 a.m. to 12:30 p.m., balloon drop at noon"
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "springdale-nye-2026",
-      "title": "New Year's Eve Celebration in Springdale",
-      "what": "Springdale rings in the new year at the Canyon Community Center with line dancing at 6, a catered dinner at 7 and live entertainment at 7:30.",
-      "price": "The town page does not list a price. Check before you go.",
-      "cost": "Check town page",
-      "url": "https://www.springdale.utah.gov/260/Zion-Joy-to-the-World",
-      "marker": 16,
-      "venue": {
-        "lat": 37.19539,
-        "lon": -112.99833
-      },
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-31": "from 6 p.m., dinner at 7 p.m., live entertainment at 7:30 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "brian-head-nye-2026",
-      "title": "New Year's Eve torchlight parade and fireworks at Brian Head",
-      "what": "a torchlight parade comes down toward the Giant Steps base at Brian Head, then fireworks at about 6:30. Best viewing is from the Giant Steps patio.",
-      "price": "It’s free to watch.",
-      "cost": "Free",
-      "url": "https://www.brianhead.com/event/new-years-eve-torchlight-parade-fireworks/",
-      "marker": 65,
-      "venue": {
-        "lat": 37.69272,
-        "lon": -112.84958
-      },
-      "interests": [
-        "free",
-        "parties",
-        "lights"
-      ],
-      "dates": {
-        "2026-12-31": "from 6 p.m. to 7 p.m., fireworks at about 6:30 p.m."
-      },
-      "update": "Weather situation, check before you go.",
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website",
-          "weather"
-        ]
-      }
-    },
-    {
-      "id": "washington-city-fireworks-2026",
-      "title": "Washington City New Year's Eve fireworks",
-      "what": "Washington City puts on a fireworks show launched from the baseball and softball complex. Watch from the community center parking lot or the softball complex. The community center building is closed that night.",
-      "price": "It’s free.",
-      "cost": "Free",
-      "url": "https://simplystgeorge.com/guides/new-years-eve-st-george/",
-      "marker": 13,
-      "venue": {
-        "lat": 37.13598,
-        "lon": -113.50164
-      },
-      "interests": [
-        "free",
-        "parties",
-        "lights"
-      ],
-      "dates": {
-        "2026-12-31": "at 10 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website",
-          "weather"
-        ]
-      }
     },
     {
       "id": "tuacahn-saturday-market-2027-01-02",
@@ -218,34 +53,13 @@
         "2027-01-02": "from 10 a.m. to 2 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
-          "website"
+          "website",
+          "weather"
         ]
       },
       "update": "Weather situation, check before you go."
-    },
-    {
-      "id": "black-desert-drone-2026",
-      "title": "New Year's Eve drone show at Black Desert Resort",
-      "what": "a drone show lights up the sky over Black Desert Resort in Ivins on New Year's Eve. Best viewing is from Basalt, the Latitude patio and the pool deck.",
-      "price": "Check the resort page before you go.",
-      "cost": "Check resort page",
-      "url": "https://www.blackdesertresort.com/blog/perfect-holiday-escape-awaits-southern-utah",
-      "marker": 8,
-      "interests": [
-        "lights",
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "at 8 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
     },
     {
       "id": "prayer-over-the-city-2027",
@@ -263,28 +77,7 @@
         "2027-01-01": "at noon, for about one hour"
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "classic-skating-kids-balloon-drop-2026",
-      "title": "Kids Early New Year's Eve Balloon Drop in St. George",
-      "what": "kids get unlimited skating, mini golf and face painting at Classic Skating in St. George, with a balloon drop full of prizes at 6.",
-      "price": "Ticket prices go up as they sell. Check the skating page for the current price.",
-      "cost": "Check skating page",
-      "url": "https://www.skatetherinq.com/upcoming-events",
-      "marker": 6,
-      "interests": [
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from noon to 6:30 p.m., balloon drop at 6 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -305,7 +98,7 @@
         "2027-01-01": "from 7:30 a.m. to 9:30 a.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -326,11 +119,13 @@
         "2027-01-01": "from 11 a.m. to 1 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
-          "website"
+          "website",
+          "weather"
         ]
-      }
+      },
+      "update": "Weather situation, check before you go."
     },
     {
       "id": "docutah-bedrock-kayenta-2027",
@@ -347,187 +142,9 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
-        ]
-      }
-    },
-    {
-      "id": "midnight-glow-2026",
-      "title": "Midnight Glow high school New Year's Eve party in St. George",
-      "what": "a neon New Year's Eve party for high school students at Black Hill Event Venue in St. George, with a live DJ, dancing and a midnight cash balloon drop. Bring your high school student ID.",
-      "price": "Tickets are $35, $45 with food, or $80 for VIP.",
-      "cost": "$35-$80",
-      "url": "https://435locals.com/event/midnight-glow/",
-      "marker": 6,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "ages": "High school",
-      "dates": {
-        "2026-12-31": "from 9:30 p.m. to 12:30 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "pickle-play-nye-2026",
-      "title": "New Year's Eve Bash at Pickle & Play in Cedar City",
-      "what": "a back to the '80s New Year's Eve bash in Cedar City with mini golf, pickleball challenges, a roller skating rink and prizes.",
-      "price": "Admission is $25 per person, or $125 for a family of six.",
-      "cost": "$25",
-      "url": "https://visitcedarcity.com/event/new-years-eve-bash-pickle-%26-play/2417/",
-      "marker": 57,
-      "interests": [
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from 8 p.m. to 12:30 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "masquerade-nye-cedar-city-2026",
-      "title": "Masquerade New Year's Eve Party in Cedar City",
-      "what": "a masquerade New Year's Eve party in downtown Cedar City. Come dressed and masked to ring in the new year.",
-      "price": "The listing does not list a price. Check before you go.",
-      "cost": "Check listing",
-      "url": "https://435locals.com/event/masquerade-new-year-eve-party/",
-      "marker": 59,
-      "interests": [
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from 8 p.m. to 1 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "runaway-fire-nye-2026",
-      "title": "Runaway Fire New Year's Eve at The Roadhouse BBQ in Enoch",
-      "what": "Runaway Fire plays an early New Year's Eve celebration at The Roadhouse BBQ in Enoch until the ball drops in New York at 10, then open mic and jam until midnight. A full BBQ buffet is included.",
-      "price": "Early bird tickets were $25 before December 20, buffet included. Check the current price before you go.",
-      "cost": "Check listing",
-      "url": "https://435locals.com/event/runaway-fire-at-the-roadhouse-bbq/",
-      "marker": 62,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-31": "from 7 p.m. to 10 p.m., open mic until midnight"
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "toast-to-2027-hot-springs-2026",
-      "title": "Toast to 2027 at Zion Canyon Hot Springs in La Verkin",
-      "what": "ring in the new year in illuminated mineral pools at Zion Canyon Hot Springs in La Verkin, with a live DJ in the adults-only area and a complimentary midnight toast.",
-      "price": "Packages are available for all ages and for the 21 and over area, with special pricing for Washington County residents. Check the springs page for prices.",
-      "cost": "Check springs page",
-      "url": "https://435locals.com/event/toast-to-2027-at-zion-canyon-hot-springs/",
-      "marker": 16,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-31": "from 7 p.m. to 12:30 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "single-adult-dance-hurricane-2026",
-      "title": "New Year's Eve dance for single adults 36 and over in Hurricane",
-      "what": "a New Year's Eve dance in Hurricane for single adults 36 and older.",
-      "price": "The listing does not list a price. Check before you go.",
-      "cost": "Check listing",
-      "url": "https://local.churchofjesuschrist.org/en/units/us/ut/hurricane-utah-stake/events/new-year-eve-dance-single-adults-36",
-      "marker": 16,
-      "interests": [
-        "parties"
-      ],
-      "ages": "Single adults 36+",
-      "dates": {
-        "2026-12-31": "from 6 p.m. to 12:30 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "last-light-bit-spur-2026",
-      "title": "The Last Light New Year's Eve at the Bit & Spur in Springdale",
-      "what": "The Last Light plays reggae, rock and funk through midnight at the Bit & Spur saloon in Springdale.",
-      "price": "Tickets are $20 in advance.",
-      "cost": "$20",
-      "url": "https://www.tinytownsusa.com/ut/springdale/events/the-last-light-at-bit",
-      "marker": 16,
-      "interests": [
-        "concerts",
-        "parties"
-      ],
-      "ages": "21+",
-      "dates": {
-        "2026-12-31": "from 10 p.m. to 1 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "last-chair-nye-2026",
-      "title": "New Year's Eve at the Last Chair at Brian Head",
-      "what": "the Last Chair Grill at Brian Head has live music from Muddy Boots on New Year's Eve, and everyone is welcome for the music and festivities from 9. Dinner reservations are sold out.",
-      "price": "Dinner was $100 for adults and $50 for kids 12 and under, and reservations are sold out. Check the resort page before you go for the music.",
-      "cost": "Dinner sold out",
-      "url": "https://www.brianhead.com/event/new-years-eve-celebration-the-last-chair/",
-      "marker": 65,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-31": "live music from 9 p.m. to 1 a.m., dinner sold out"
-      },
-      "update": "Weather situation, check before you go.",
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website",
-          "weather"
         ]
       }
     },
@@ -548,122 +165,12 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website",
           "weather"
         ]
       }
-    },
-    {
-      "id": "live-nativity-farm-hurricane-2026",
-      "title": "Live Nativity at The Farm in Hurricane",
-      "what": "a live Nativity at The Farm in Hurricane, with evening entry times. Book online, separate from Christmas on The Farm.",
-      "price": "Donation based, give what you can. Book online.",
-      "cost": "Donation",
-      "url": "https://sgwom.com/events/live-nativity-at-the-farm-in-hurricane-2026/",
-      "marker": 16,
-      "interests": [
-        "lights",
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "entry times 5:45, 6:45, 7:45 and 8:45 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "confetti-kids-new-years-twilight-2026",
-      "title": "New Year's Twilight at Confetti Kids Club in St. George",
-      "what": "a glow party for kids at Confetti Kids Club in St. George, with glow games, playground fun and a confetti countdown. Each child gets a confetti popper.",
-      "price": "Tickets are $20, $15 for siblings and members, or $25 at the door.",
-      "cost": "$15-$25",
-      "url": "https://www.instagram.com/reel/DhInAosKG9A/",
-      "marker": 8,
-      "interests": [
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from 6 p.m. to 8 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "hidden-springs-family-nye-2026",
-      "title": "Hidden Springs Family New Year's Eve Party in Ivins",
-      "what": "a family New Year's Eve party at Hidden Springs RV Resort in Ivins, with music, food trucks, train rides and an early countdown.",
-      "price": "It's free.",
-      "cost": "Free",
-      "url": "https://thingstodoinutah.com/new-years-eve/",
-      "marker": 8,
-      "interests": [
-        "free",
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from 7 p.m. to 9 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website",
-          "weather"
-        ]
-      }
-    },
-    {
-      "id": "noon-years-legacy-village-2026",
-      "title": "Noon Years at Legacy Village in St. George",
-      "what": "a noon countdown at Legacy Village in St. George, with music, refreshments and treats. Everyone is welcome.",
-      "price": "The listing does not list a price. Check before you go.",
-      "cost": "Check listing",
-      "url": "https://435locals.com/event/noon-years-at-legacy-village/",
-      "marker": 6,
-      "interests": [
-        "parties"
-      ],
-      "dates": {
-        "2026-12-31": "from noon to 1 p.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "masquerade-ball-pecan-valley-2026",
-      "title": "New Year's Eve Masquerade Ball in Hurricane",
-      "what": "a masquerade ball at Pecan Valley Resort in Hurricane, with a DJ, appetizers and sparkling cider at midnight.",
-      "price": "Tickets are $80 per person or $150 per couple.",
-      "cost": "$80-$150",
-      "url": "https://435locals.com/event/new-years-eve-masquerade-ball/",
-      "marker": 16,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "dates": {
-        "2026-12-31": "from 9:30 p.m. to 1 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
-        "sources": [
-          "website"
-        ]
-      },
-      "ages": "18+"
     },
     {
       "id": "quail-creek-polar-plunge-2027",
@@ -680,12 +187,14 @@
         "2027-01-01": "registration from 11 a.m., announcements at noon"
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
-          "website"
+          "website",
+          "weather"
         ]
       },
-      "ages": "8+"
+      "ages": "8+",
+      "update": "Weather situation, check before you go."
     },
     {
       "id": "off-the-cuff-improv-2027-01-01",
@@ -703,7 +212,7 @@
         "2027-01-01": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -725,9 +234,10 @@
         "2027-01-02": "from 9 a.m. to 1 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
-          "website"
+          "website",
+          "weather"
         ]
       },
       "update": "Weather situation, check before you go."
@@ -735,7 +245,7 @@
     {
       "id": "free-movie-matinee-st-george-library-2027-01-02",
       "title": "Free Movie Matinee at the St. George Library",
-      "what": "a free movie matinee at the St. George Library. The movie title is not posted yet.",
+      "what": "a free movie matinee at the St. George Library. The movie is Forgotten Island.",
       "price": "It's free.",
       "cost": "Free",
       "url": "https://sgwom.com/events/free-movie-matinee-at-the-st-george-library-january-2-2027/",
@@ -748,7 +258,7 @@
         "2027-01-02": "from 2 p.m. to 4 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -770,30 +280,7 @@
         "2027-01-02": "Roadhouse Wranglers at 7 p.m., open mic at 8 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "saints-sinners-nye-2026",
-      "title": "New Year's Eve at Saints & Sinners in St. George",
-      "what": "Saints & Sinners in St. George rings in the new year with music by GROOVONIX, drinks and dancing.",
-      "price": "Tickets are $30.45 to $41.84.",
-      "cost": "$30-$42",
-      "url": "https://www.eventbrite.com/e/new-years-eve-at-saints-sinners-tickets-2005718061715?aff=ebdssbcitybrowse",
-      "marker": 8,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "ages": "21+",
-      "dates": {
-        "2026-12-31": "from 7 p.m. to 1:30 a.m."
-      },
-      "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -815,7 +302,7 @@
         "2027-01-02": "from 6 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -836,7 +323,7 @@
         "2027-01-04": "at noon"
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -857,7 +344,7 @@
         "2027-01-05": "from 6 p.m. to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -878,30 +365,7 @@
         "2027-01-05": "social hour 6:30 p.m., talk at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
-        "sources": [
-          "website"
-        ]
-      }
-    },
-    {
-      "id": "disco-diamonds-nye-2026",
-      "title": "Disco & Diamonds New Year's Eve in St. George",
-      "what": "Zion Brewery Station II in downtown St. George rings in 2027 with karaoke from 7 to 10, a DJ dance party after, and a balloon drop at midnight. Sequins and disco outfits welcome.",
-      "price": "The listing does not list a price. Check before you go.",
-      "cost": "Check listing",
-      "url": "https://435locals.com/event/disco-diamonds-new-years-eve/",
-      "marker": 8,
-      "interests": [
-        "parties",
-        "concerts"
-      ],
-      "ages": "21+",
-      "dates": {
-        "2026-12-31": "from 7 p.m. to 1 a.m., karaoke 7 to 10 p.m., DJ after, balloon drop at midnight"
-      },
-      "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -924,7 +388,7 @@
         "2027-01-01": "from 7 p.m. to 11 p.m., bar opens at 2 p.m."
       },
       "checked": {
-        "at": "2026-12-31T07:04:43-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -945,7 +409,7 @@
         "2027-01-06": "from 8 a.m. to 9 a.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -966,7 +430,7 @@
         "2027-01-06": "from 4 p.m. to 6 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -987,7 +451,7 @@
         "2027-01-06": "from 6 p.m. to 7 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -1015,9 +479,10 @@
       },
       "update": "Weather situation, check before you go.",
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
-          "website"
+          "website",
+          "weather"
         ]
       }
     },
@@ -1038,7 +503,7 @@
         "2027-01-06": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -1060,7 +525,7 @@
         "2027-01-06": "at 4 p.m. and 6 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
@@ -1084,7 +549,116 @@
         "2027-01-09": "at 7:30 p.m."
       },
       "checked": {
-        "at": "2026-12-31T11:58:52-07:00",
+        "at": "2027-01-01T07:00:07-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "suma-first-friday-2027-01-01",
+      "title": "First Friday at the Southern Utah Museum of Art in Cedar City",
+      "what": "the Southern Utah Museum of Art in Cedar City stays open late for First Friday, with exhibitions and hands-on activities. All ages are welcome.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://visitcedarcity.com/event/suma%3a-first-friday/1688/",
+      "marker": 59,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-01": "from 6 p.m. to 8 p.m."
+      },
+      "checked": {
+        "at": "2027-01-01T07:00:07-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "chilly-willy-2027-01-02",
+      "title": "Chilly Willy 5K, 10K and Half Marathon in St. George",
+      "what": "runners start the new year at Crosby Family Confluence Park in St. George, with 5K, 10K and half marathon distances all starting at 9.",
+      "price": "Registration is $32.50 to $62.50, depending on distance.",
+      "cost": "$32.50-$62.50",
+      "url": "https://sgwom.com/events/chilly-willy-5k10khalf-marathon-2027/",
+      "marker": 6,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-02": "all distances start at 9 a.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2027-01-01T07:00:07-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "saints-sinners-sunday-breakfast-2027-01-03",
+      "title": "Sunday all you can eat breakfast at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George serves a Sunday all you can eat breakfast, with a Bloody Mary bar.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/sunday-all-you-can-eat-breakfast-at-saints-sinners/",
+      "marker": 8,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-03": "from 10:30 a.m."
+      },
+      "checked": {
+        "at": "2027-01-01T07:00:07-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "trash-cleanup-sand-hollow-2027-01-05",
+      "title": "Trash cleanup with a ranger at Sand Hollow",
+      "what": "volunteers help a park ranger clean up the Main Beach at Sand Hollow State Park near Hurricane. Wear gloves, buckets are provided.",
+      "price": "It's free, and park entry is waived for volunteers.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/trash-cleanup-with-a-ranger-at-sand-hollow-january-5-2027/",
+      "marker": 16,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-05": "from 4 p.m. to 5 p.m."
+      },
+      "checked": {
+        "at": "2027-01-01T07:00:07-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "saints-sinners-karaoke-thursdays-2027-01-07",
+      "title": "Karaoke Thursdays at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George hosts karaoke on Thursday night, with half-off pizzas all day Thursday.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/karaoke-thursdays-3/",
+      "marker": 8,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2027-01-07": "from 7 p.m. to 10 p.m."
+      },
+      "checked": {
+        "at": "2027-01-01T07:00:07-07:00",
         "sources": [
           "website"
         ]
