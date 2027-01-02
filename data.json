@@ -1,561 +1,647 @@
 {
- "updated": "2027-01-02T07:01:23-07:00",
- "happenings": [
-  {
-   "id": "tuacahn-saturday-market-2027-01-02",
-   "title": "Tuacahn Saturday Market in Ivins",
-   "what": "an outdoor market in the red rock canyon at Tuacahn in Ivins, with local artwork, crafts, food and free entertainment. It runs weather permitting.",
-   "price": "Admission and live entertainment are free.",
-   "cost": "Free",
-   "url": "https://www.tuacahn.org/saturday-market/",
-   "marker": 8,
-   "venue": {
-    "lat": 37.19055,
-    "lon": -113.65913
-   },
-   "interests": [
-    "free",
-    "sales",
-    "concerts"
-   ],
-   "dates": {
-    "2027-01-02": "from 10 a.m. to 2 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website",
-     "weather"
-    ]
-   },
-   "update": "Weather situation, check before you go."
-  },
-  {
-   "id": "cedar-city-farmers-market-2027-01-02",
-   "title": "Cedar City Farmers Market",
-   "what": "a farmers market in Cedar City on Saturday morning, back after the December 26 closure.",
-   "price": "It's free.",
-   "cost": "Free",
-   "url": "https://sgwom.com/events/cedar-city-farmers-market-2026/",
-   "marker": 59,
-   "interests": [
-    "free",
-    "sales"
-   ],
-   "dates": {
-    "2027-01-02": "from 9 a.m. to 1 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website",
-     "weather"
-    ]
-   },
-   "update": "Weather situation, check before you go."
-  },
-  {
-   "id": "free-movie-matinee-st-george-library-2027-01-02",
-   "title": "Free Movie Matinee at the St. George Library",
-   "what": "a free movie matinee at the St. George Library. The movie is Forgotten Island.",
-   "price": "It's free.",
-   "cost": "Free",
-   "url": "https://sgwom.com/events/free-movie-matinee-at-the-st-george-library-january-2-2027/",
-   "marker": 8,
-   "interests": [
-    "free",
-    "plays"
-   ],
-   "dates": {
-    "2027-01-02": "from 2 p.m. to 4 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "roadhouse-wranglers-enoch-2027-01-02",
-   "title": "Live music at The RoadHouse BBQ in Enoch",
-   "what": "the Roadhouse Wranglers play at The RoadHouse BBQ in Enoch, with a live-band open mic after.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://visitcedarcity.com/event/live-music-at-willow-glen-resort/1503/",
-   "marker": 62,
-   "interests": [
-    "concerts",
-    "parties"
-   ],
-   "dates": {
-    "2027-01-02": "Roadhouse Wranglers at 7 p.m., open mic at 8 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "run-it-back-saints-sinners-2027-01-02",
-   "title": "Run It Back at Saints & Sinners in St. George",
-   "what": "Saints & Sinners in St. George hosts Run It Back on Saturday night. The listing does not say more, so check before you go.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://allevents.in/saint-george-ut/parties",
-   "marker": 8,
-   "interests": [
-    "parties"
-   ],
-   "ages": "21+",
-   "dates": {
-    "2027-01-02": "from 6 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "legacy-lecture-tabernacle-2027-01-04",
-   "title": "Legacy Lecture at the St. George Tabernacle",
-   "what": "the St. George Tabernacle hosts a noon lecture on then and now, a visual history of change in Washington County.",
-   "price": "It's free.",
-   "cost": "Free",
-   "url": "https://stgeorgechamber.com/january-2027-tabernacle-events/",
-   "marker": 8,
-   "interests": [
-    "free"
-   ],
-   "dates": {
-    "2027-01-04": "at noon"
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "fairway-drive-christmas-trains-2027-01-05",
-   "title": "Christmas trains on Fairway Drive in Cedar City",
-   "what": "drive by the Christmas trains on Fairway Drive in Cedar City on the last listed night.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://visitcedarcity.com/event/merry-christmas-fairway-dr/2409/",
-   "marker": 59,
-   "interests": [
-    "lights"
-   ],
-   "dates": {
-    "2027-01-05": "from 6 p.m. to 9 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "voyager-lecture-kayenta-2027-01-05",
-   "title": "Voyager Lecture at Kayenta in Ivins",
-   "what": "a lecture on the peoples of the Great Basin at the Center for the Arts at Kayenta in Ivins, with a social hour before the talk.",
-   "price": "Tickets are $25.",
-   "cost": "$25",
-   "url": "https://sgwom.com/events/voyager-lecture-series-early-settlement-of-utah-with-dr-cassie-clark-2027/",
-   "marker": 8,
-   "interests": [
-    "plays"
-   ],
-   "dates": {
-    "2027-01-05": "social hour 6:30 p.m., talk at 7:30 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "winged-wonders-sand-hollow-2027-01-06",
-   "title": "Winged Wonders bird walk at Sand Hollow",
-   "what": "a ranger leads a morning bird walk along the west dam at Sand Hollow State Park near Hurricane. Binoculars are provided.",
-   "price": "The event itself is free; park entry is required.",
-   "cost": "Free, park entry required",
-   "url": "https://stateparks.utah.gov/event/winged-wonders-20/",
-   "marker": 16,
-   "interests": [
-    "free"
-   ],
-   "dates": {
-    "2027-01-06": "from 8 a.m. to 9 a.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "wonder-wednesday-suma-2027-01-06",
-   "title": "Wonder Wednesday at the Southern Utah Museum of Art in Cedar City",
-   "what": "an after-school art activity for elementary school children at the Southern Utah Museum of Art in Cedar City.",
-   "price": "It's free.",
-   "cost": "Free",
-   "url": "https://mamalaneweekly.com/family-event/cedar-city-wonder-wednesday-2027-01-06/",
-   "marker": 59,
-   "interests": [
-    "free"
-   ],
-   "dates": {
-    "2027-01-06": "from 4 p.m. to 6 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "camino-talk-washington-library-2027-01-06",
-   "title": "Walking the Camino de Santiago talk in Washington City",
-   "what": "the Washington City Library hosts a free talk for adults on walking the Camino de Santiago as a pilgrimage.",
-   "price": "It's free.",
-   "cost": "Free",
-   "url": "https://sgwom.com/events/walking-the-camino-de-santiago-at-the-washington-city-library-2027/",
-   "marker": 13,
-   "interests": [
-    "free"
-   ],
-   "dates": {
-    "2027-01-06": "from 6 p.m. to 7 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "red-cliffs-light-show-2026",
-   "title": "Red Cliffs Light Show on the Terrace in St. George",
-   "what": "the Red Cliffs Mall terrace in St. George runs a light show every hour on the hour from 5 p.m., daily through January 3rd.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://sgwom.com/events/red-cliffs-light-show-on-the-terrace-2026/",
-   "marker": 9,
-   "venue": {
-    "lat": 37.11652,
-    "lon": -113.546675
-   },
-   "interests": [
-    "lights"
-   ],
-   "daily": {
-    "from": "2026-12-31",
-    "to": "2027-01-03",
-    "when": "Every day, shows every hour on the hour from 5 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website",
-     "weather"
-    ]
-   }
-  },
-  {
-   "id": "big-iron-swing-dance-2027-01-01",
-   "title": "Big Iron Country Swing Dance in Cedar City",
-   "what": "country swing dancing at The Venue in Cedar City, with dance instruction from 8 to 9 and open dancing after.",
-   "price": "Admission is $5 during instruction and $7 after 9.",
-   "cost": "$5-$7",
-   "url": "https://visitcedarcity.com/event/big-iron-country-swing-dance/1801/",
-   "marker": 57,
-   "interests": [
-    "parties",
-    "concerts"
-   ],
-   "dates": {
-    "2027-01-06": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "bowmans-family-movie-night-2027-01-06",
-   "title": "Bowman's Wednesdays Family Movie Night in Cedar City",
-   "what": "a family movie on the patio at Bowman's Cowboy Kitchen in Cedar City. The title changes weekly.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://visitcedarcity.com/event/bowmans-wednesdays-family-movie-night/1547/",
-   "marker": 59,
-   "interests": [
-    "plays",
-    "parties"
-   ],
-   "dates": {
-    "2027-01-06": "at 4 p.m. and 6 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "nic-chamberlain-80s-party-2027-01-07",
-   "title": "The Ultimate 80's Party in St. George",
-   "what": "Nic Chamberlain leads an '80s party concert at the Performing Arts Campus in St. George, with dance-floor favorites and classic rock anthems.",
-   "price": "The listing does not list a single ticket price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://simplystgeorge.com/events/",
-   "marker": 8,
-   "interests": [
-    "concerts",
-    "parties"
-   ],
-   "dates": {
-    "2027-01-07": "at 7:30 p.m.",
-    "2027-01-08": "at 7:30 p.m.",
-    "2027-01-09": "at 7:30 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "chilly-willy-2027-01-02",
-   "title": "Chilly Willy 5K, 10K and Half Marathon in St. George",
-   "what": "runners start the new year at Crosby Family Confluence Park in St. George, with 5K, 10K and half marathon distances all starting at 9.",
-   "price": "Registration is $32.50 to $62.50, depending on distance.",
-   "cost": "$32.50-$62.50",
-   "url": "https://sgwom.com/events/chilly-willy-5k10khalf-marathon-2027/",
-   "marker": 6,
-   "interests": [
-    "parties"
-   ],
-   "dates": {
-    "2027-01-02": "all distances start at 9 a.m."
-   },
-   "update": "Weather situation, check before you go.",
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website",
-     "weather"
-    ]
-   }
-  },
-  {
-   "id": "saints-sinners-sunday-breakfast-2027-01-03",
-   "title": "Sunday all you can eat breakfast at Saints & Sinners in St. George",
-   "what": "Saints & Sinners in St. George serves a Sunday all you can eat breakfast, with a Bloody Mary bar.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://435locals.com/event/sunday-all-you-can-eat-breakfast-at-saints-sinners/",
-   "marker": 8,
-   "interests": [
-    "parties"
-   ],
-   "dates": {
-    "2027-01-03": "from 10:30 a.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "trash-cleanup-sand-hollow-2027-01-05",
-   "title": "Trash cleanup with a ranger at Sand Hollow",
-   "what": "volunteers help a park ranger clean up the Main Beach at Sand Hollow State Park near Hurricane. Wear gloves, buckets are provided.",
-   "price": "It's free, and park entry is waived for volunteers.",
-   "cost": "Free",
-   "url": "https://sgwom.com/events/trash-cleanup-with-a-ranger-at-sand-hollow-january-5-2027/",
-   "marker": 16,
-   "interests": [
-    "free"
-   ],
-   "dates": {
-    "2027-01-05": "from 4 p.m. to 5 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "saints-sinners-karaoke-thursdays-2027-01-07",
-   "title": "Karaoke Thursdays at Saints & Sinners in St. George",
-   "what": "Saints & Sinners in St. George hosts karaoke on Thursday night, with half-off pizzas all day Thursday.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://435locals.com/event/karaoke-thursdays-3/",
-   "marker": 8,
-   "interests": [
-    "parties",
-    "concerts"
-   ],
-   "ages": "21+",
-   "dates": {
-    "2027-01-07": "from 7 p.m. to 10 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "off-the-cuff-improv-2027-01-08",
-   "title": "Off the Cuff improv show in Cedar City",
-   "what": "an improv comedy show at Off The Cuff in Cedar City, the first show of 2027.",
-   "price": "A $10 donation is suggested.",
-   "cost": "$10 donation",
-   "url": "https://visitcedarcity.com/event/off-the-cuff-weekly-show/1783/",
-   "marker": 57,
-   "interests": [
-    "plays",
-    "parties"
-   ],
-   "dates": {
-    "2027-01-08": "at 7:30 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "desperado-eagles-tribute-cedar-city-2027-01-09",
-   "title": "Desperado Eagles tribute in Cedar City",
-   "what": "Desperado plays the music of the Eagles at the Heritage Center Theater in Cedar City.",
-   "price": "Tickets are listed at $20 to $65. Check before you go.",
-   "cost": "$20-$65",
-   "url": "https://visitcedarcity.com",
-   "marker": 57,
-   "interests": [
-    "concerts"
-   ],
-   "dates": {
-    "2027-01-09": "at 7:30 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "home-by-10-saints-sinners-2027-01-09",
-   "title": "Home By 10 at Saints & Sinners in St. George",
-   "what": "Saints & Sinners in St. George hosts Home By 10, a New Year old school moves party. The listing does not say more, so check before you go.",
-   "price": "The listing does not list a price. Check before you go.",
-   "cost": "Check listing",
-   "url": "https://allevents.in/saint-george-ut/parties",
-   "marker": 8,
-   "interests": [
-    "parties",
-    "concerts"
-   ],
-   "ages": "21+",
-   "dates": {
-    "2027-01-09": "from 5 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  },
-  {
-   "id": "tuacahn-saturday-market-2027-01-09",
-   "title": "Tuacahn Saturday Market in Ivins",
-   "what": "an outdoor market in the red rock canyon at Tuacahn in Ivins, with local artwork, crafts, food and free entertainment. It runs weather permitting.",
-   "price": "Admission and live entertainment are free.",
-   "cost": "Free",
-   "url": "https://www.tuacahn.org/saturday-market/",
-   "marker": 8,
-   "venue": {
-    "lat": 37.19055,
-    "lon": -113.65913
-   },
-   "interests": [
-    "free",
-    "sales",
-    "concerts"
-   ],
-   "dates": {
-    "2027-01-09": "from 10 a.m. to 2 p.m."
-   },
-   "checked": {
-    "at": "2027-01-02T07:01:23-07:00",
-    "sources": [
-     "website"
-    ]
-   }
-  }
- ],
- "pictures": [
-  {
-   "id": "kolob",
-   "file": "images/kolob.jpg",
-   "caption": "Kolob Canyons, Zion",
-   "credit": "Michael Gäbler, CC BY 3.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Kolob_Canyons_part_of_Zion_National_Park.JPG",
-   "story": "Kolob Canyons"
-  },
-  {
-   "id": "temple",
-   "file": "images/temple.jpg",
-   "caption": "St. George Temple",
-   "credit": "Jrozwado, CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:St_George,_UT_-_St_George_Temple_(2).jpg",
-   "story": "Two temples in St. George"
-  },
-  {
-   "id": "cottonMill",
-   "file": "images/cotton-mill.jpg",
-   "caption": "The old cotton mill, historic photo",
-   "credit": "George A. Grant, public domain",
-   "page": "https://commons.wikimedia.org/wiki/File:Old_abandoned_cotton_mill_at_Washington,_Utah._-_NARA_-_520415.jpg",
-   "story": "The cotton mill town"
-  },
-  {
-   "id": "desertGarden",
-   "file": "images/desert-garden.jpg",
-   "caption": "Red Hills Desert Garden by day",
-   "credit": "Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Red_Hills_Desert_Garden_kz01.jpg"
-  }
- ],
- "favorites": []
+  "updated": "2027-01-02T12:00:00-07:00",
+  "happenings": [
+    {
+      "id": "tuacahn-saturday-market-2027-01-02",
+      "title": "Tuacahn Saturday Market in Ivins",
+      "what": "an outdoor market in the red rock canyon at Tuacahn in Ivins, with local artwork, crafts, food and free entertainment. It runs weather permitting.",
+      "price": "Admission and live entertainment are free.",
+      "cost": "Free",
+      "url": "https://www.tuacahn.org/saturday-market/",
+      "marker": 8,
+      "venue": {
+        "lat": 37.19055,
+        "lon": -113.65913
+      },
+      "interests": [
+        "free",
+        "sales",
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-02": "from 10 a.m. to 2 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "cedar-city-farmers-market-2027-01-02",
+      "title": "Cedar City Farmers Market",
+      "what": "a farmers market in Cedar City on Saturday morning, back after the December 26 closure.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/cedar-city-farmers-market-2026/",
+      "marker": 59,
+      "interests": [
+        "free",
+        "sales"
+      ],
+      "dates": {
+        "2027-01-02": "from 9 a.m. to 1 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      },
+      "update": "Weather situation, check before you go."
+    },
+    {
+      "id": "free-movie-matinee-st-george-library-2027-01-02",
+      "title": "Free Movie Matinee at the St. George Library",
+      "what": "a free movie matinee at the St. George Library. The movie is Forgotten Island.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/free-movie-matinee-at-the-st-george-library-january-2-2027/",
+      "marker": 8,
+      "interests": [
+        "free",
+        "plays"
+      ],
+      "dates": {
+        "2027-01-02": "from 2 p.m. to 4 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "roadhouse-wranglers-enoch-2027-01-02",
+      "title": "Live music at The RoadHouse BBQ in Enoch",
+      "what": "the Roadhouse Wranglers play at The RoadHouse BBQ in Enoch, with a live-band open mic after.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://visitcedarcity.com/event/live-music-at-willow-glen-resort/1503/",
+      "marker": 62,
+      "interests": [
+        "concerts",
+        "parties"
+      ],
+      "dates": {
+        "2027-01-02": "Roadhouse Wranglers at 7 p.m., open mic at 8 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "run-it-back-saints-sinners-2027-01-02",
+      "title": "Run It Back at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George hosts Run It Back on Saturday night. The listing does not say more, so check before you go.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://allevents.in/saint-george-ut/parties",
+      "marker": 8,
+      "interests": [
+        "parties"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2027-01-02": "from 6 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "legacy-lecture-tabernacle-2027-01-04",
+      "title": "Legacy Lecture at the St. George Tabernacle",
+      "what": "the St. George Tabernacle hosts a noon lecture on then and now, a visual history of change in Washington County.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://stgeorgechamber.com/january-2027-tabernacle-events/",
+      "marker": 8,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-04": "at noon"
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "fairway-drive-christmas-trains-2027-01-05",
+      "title": "Christmas trains on Fairway Drive in Cedar City",
+      "what": "drive by the Christmas trains on Fairway Drive in Cedar City on the last listed night.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://visitcedarcity.com/event/merry-christmas-fairway-dr/2409/",
+      "marker": 59,
+      "interests": [
+        "lights"
+      ],
+      "dates": {
+        "2027-01-05": "from 6 p.m. to 9 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "voyager-lecture-kayenta-2027-01-05",
+      "title": "Voyager Lecture at Kayenta in Ivins",
+      "what": "a lecture on the peoples of the Great Basin at the Center for the Arts at Kayenta in Ivins, with a social hour before the talk.",
+      "price": "Tickets are $25.",
+      "cost": "$25",
+      "url": "https://sgwom.com/events/voyager-lecture-series-early-settlement-of-utah-with-dr-cassie-clark-2027/",
+      "marker": 8,
+      "interests": [
+        "plays"
+      ],
+      "dates": {
+        "2027-01-05": "social hour 6:30 p.m., talk at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "winged-wonders-sand-hollow-2027-01-06",
+      "title": "Winged Wonders bird walk at Sand Hollow",
+      "what": "a ranger leads a morning bird walk along the west dam at Sand Hollow State Park near Hurricane. Binoculars are provided.",
+      "price": "The event itself is free; park entry is required.",
+      "cost": "Free, park entry required",
+      "url": "https://stateparks.utah.gov/event/winged-wonders-20/",
+      "marker": 16,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-06": "from 8 a.m. to 9 a.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "wonder-wednesday-suma-2027-01-06",
+      "title": "Wonder Wednesday at the Southern Utah Museum of Art in Cedar City",
+      "what": "an after-school art activity for elementary school children at the Southern Utah Museum of Art in Cedar City.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://mamalaneweekly.com/family-event/cedar-city-wonder-wednesday-2027-01-06/",
+      "marker": 59,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-06": "from 4 p.m. to 6 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "camino-talk-washington-library-2027-01-06",
+      "title": "Walking the Camino de Santiago talk in Washington City",
+      "what": "the Washington City Library hosts a free talk for adults on walking the Camino de Santiago as a pilgrimage.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/walking-the-camino-de-santiago-at-the-washington-city-library-2027/",
+      "marker": 13,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-06": "from 6 p.m. to 7 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "red-cliffs-light-show-2026",
+      "title": "Red Cliffs Light Show on the Terrace in St. George",
+      "what": "the Red Cliffs Mall terrace in St. George runs a light show every hour on the hour from 5 p.m., daily through January 3rd.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://sgwom.com/events/red-cliffs-light-show-on-the-terrace-2026/",
+      "marker": 9,
+      "venue": {
+        "lat": 37.11652,
+        "lon": -113.546675
+      },
+      "interests": [
+        "lights"
+      ],
+      "daily": {
+        "from": "2026-12-31",
+        "to": "2027-01-03",
+        "when": "Every day, shows every hour on the hour from 5 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "big-iron-swing-dance-2027-01-01",
+      "title": "Big Iron Country Swing Dance in Cedar City",
+      "what": "country swing dancing at The Venue in Cedar City, with dance instruction from 8 to 9 and open dancing after.",
+      "price": "Admission is $5 during instruction and $7 after 9.",
+      "cost": "$5-$7",
+      "url": "https://visitcedarcity.com/event/big-iron-country-swing-dance/1801/",
+      "marker": 57,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-06": "from 8 p.m. to midnight, instruction 8 to 9 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "bowmans-family-movie-night-2027-01-06",
+      "title": "Bowman's Wednesdays Family Movie Night in Cedar City",
+      "what": "a family movie on the patio at Bowman's Cowboy Kitchen in Cedar City. The title changes weekly.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://visitcedarcity.com/event/bowmans-wednesdays-family-movie-night/1547/",
+      "marker": 59,
+      "interests": [
+        "plays",
+        "parties"
+      ],
+      "dates": {
+        "2027-01-06": "at 4 p.m. and 6 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "nic-chamberlain-80s-party-2027-01-07",
+      "title": "The Ultimate 80's Party in St. George",
+      "what": "Nic Chamberlain leads an '80s party concert at the Performing Arts Campus in St. George, with dance-floor favorites and classic rock anthems.",
+      "price": "The listing does not list a single ticket price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://simplystgeorge.com/events/",
+      "marker": 8,
+      "interests": [
+        "concerts",
+        "parties"
+      ],
+      "dates": {
+        "2027-01-07": "at 7:30 p.m.",
+        "2027-01-08": "at 7:30 p.m.",
+        "2027-01-09": "at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "chilly-willy-2027-01-02",
+      "title": "Chilly Willy 5K, 10K and Half Marathon in St. George",
+      "what": "runners start the new year at Crosby Family Confluence Park in St. George, with 5K, 10K and half marathon distances all starting at 9.",
+      "price": "Registration is $32.50 to $62.50, depending on distance.",
+      "cost": "$32.50-$62.50",
+      "url": "https://sgwom.com/events/chilly-willy-5k10khalf-marathon-2027/",
+      "marker": 6,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-02": "all distances start at 9 a.m."
+      },
+      "update": "Weather situation, check before you go.",
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website",
+          "weather"
+        ]
+      }
+    },
+    {
+      "id": "saints-sinners-sunday-breakfast-2027-01-03",
+      "title": "Sunday all you can eat breakfast at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George serves a Sunday all you can eat breakfast, with a Bloody Mary bar.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/sunday-all-you-can-eat-breakfast-at-saints-sinners/",
+      "marker": 8,
+      "interests": [
+        "parties"
+      ],
+      "dates": {
+        "2027-01-03": "from 10:30 a.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "trash-cleanup-sand-hollow-2027-01-05",
+      "title": "Trash cleanup with a ranger at Sand Hollow",
+      "what": "volunteers help a park ranger clean up the Main Beach at Sand Hollow State Park near Hurricane. Wear gloves, buckets are provided.",
+      "price": "It's free, and park entry is waived for volunteers.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/trash-cleanup-with-a-ranger-at-sand-hollow-january-5-2027/",
+      "marker": 16,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-05": "from 4 p.m. to 5 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "saints-sinners-karaoke-thursdays-2027-01-07",
+      "title": "Karaoke Thursdays at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George hosts karaoke on Thursday night, with half-off pizzas all day Thursday.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://435locals.com/event/karaoke-thursdays-3/",
+      "marker": 8,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2027-01-07": "from 7 p.m. to 10 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "off-the-cuff-improv-2027-01-08",
+      "title": "Off the Cuff improv show in Cedar City",
+      "what": "an improv comedy show at Off The Cuff in Cedar City, the first show of 2027.",
+      "price": "A $10 donation is suggested.",
+      "cost": "$10 donation",
+      "url": "https://visitcedarcity.com/event/off-the-cuff-weekly-show/1783/",
+      "marker": 57,
+      "interests": [
+        "plays",
+        "parties"
+      ],
+      "dates": {
+        "2027-01-08": "at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "desperado-eagles-tribute-cedar-city-2027-01-09",
+      "title": "Desperado Eagles tribute in Cedar City",
+      "what": "Desperado plays the music of the Eagles at the Heritage Center Theater in Cedar City.",
+      "price": "Tickets are listed at $20 to $65. Check before you go.",
+      "cost": "$20-$65",
+      "url": "https://visitcedarcity.com/event/desperado-tribute-to-the-eagles-cedar-city/2310/",
+      "marker": 57,
+      "interests": [
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-09": "at 7:30 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "home-by-10-saints-sinners-2027-01-09",
+      "title": "Home By 10 at Saints & Sinners in St. George",
+      "what": "Saints & Sinners in St. George hosts Home By 10, a New Year old school moves party. The listing does not say more, so check before you go.",
+      "price": "The listing does not list a price. Check before you go.",
+      "cost": "Check listing",
+      "url": "https://allevents.in/saint-george-ut/parties",
+      "marker": 8,
+      "interests": [
+        "parties",
+        "concerts"
+      ],
+      "ages": "21+",
+      "dates": {
+        "2027-01-09": "from 5 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "tuacahn-saturday-market-2027-01-09",
+      "title": "Tuacahn Saturday Market in Ivins",
+      "what": "an outdoor market in the red rock canyon at Tuacahn in Ivins, with local artwork, crafts, food and free entertainment. It runs weather permitting.",
+      "price": "Admission and live entertainment are free.",
+      "cost": "Free",
+      "url": "https://www.tuacahn.org/saturday-market/",
+      "marker": 8,
+      "venue": {
+        "lat": 37.19055,
+        "lon": -113.65913
+      },
+      "interests": [
+        "free",
+        "sales",
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-09": "from 10 a.m. to 2 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "under-the-milky-way-snow-canyon-2027-01-08",
+      "title": "Under the Milky Way at Snow Canyon",
+      "what": "a stargazing night at the Snow Canyon scenic overlook in Ivins, with telescopes and a constellation tour. Bring a chair, a blanket and warm layers.",
+      "price": "Park entry is $15 to $20.",
+      "cost": "$15-$20",
+      "url": "https://sgwom.com/events/under-the-milky-way-at-snow-canyon-2027/",
+      "marker": 8,
+      "interests": [
+        "lights"
+      ],
+      "dates": {
+        "2027-01-08": "from 6 p.m. to 7:30 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "adventure-the-arts-sand-hollow-2027-01-09",
+      "title": "Adventure the Arts at Sand Hollow",
+      "what": "a ranger and a local guest artist lead a morning art program at Sand Hollow State Park near Hurricane. Materials are provided.",
+      "price": "The event itself is free; park entry is required.",
+      "cost": "Free, park entry required",
+      "url": "https://sgwom.com/events/adventure-the-arts-at-sand-hollow-january-2027/",
+      "marker": 16,
+      "interests": [
+        "free"
+      ],
+      "dates": {
+        "2027-01-09": "from 10 a.m. to 11 a.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "free-movie-matinee-st-george-library-2027-01-09",
+      "title": "Free Movie Matinee at the St. George Library",
+      "what": "a free movie matinee at the St. George Library. The movie title has not been posted yet.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/free-movie-matinee-at-the-st-george-library-january-9-2027/",
+      "marker": 8,
+      "interests": [
+        "free",
+        "plays"
+      ],
+      "dates": {
+        "2027-01-09": "from 2 p.m. to 4 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    },
+    {
+      "id": "organ-concert-tabernacle-2027-01-09",
+      "title": "Music for the New Year organ concert in St. George",
+      "what": "an organ concert for the new year at the St. George Tabernacle, with a year in review narrative.",
+      "price": "It's free.",
+      "cost": "Free",
+      "url": "https://sgwom.com/events/music-for-the-new-year-organ-concert-with-ben-alder-2027/",
+      "marker": 8,
+      "interests": [
+        "free",
+        "concerts"
+      ],
+      "dates": {
+        "2027-01-09": "at 7 p.m."
+      },
+      "checked": {
+        "at": "2027-01-02T12:00:00-07:00",
+        "sources": [
+          "website"
+        ]
+      }
+    }
+  ],
+  "pictures": [
+    {
+      "id": "kolob",
+      "file": "images/kolob.jpg",
+      "caption": "Kolob Canyons, Zion",
+      "credit": "Michael Gäbler, CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kolob_Canyons_part_of_Zion_National_Park.JPG",
+      "story": "Kolob Canyons"
+    },
+    {
+      "id": "temple",
+      "file": "images/temple.jpg",
+      "caption": "St. George Temple",
+      "credit": "Jrozwado, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:St_George,_UT_-_St_George_Temple_(2).jpg",
+      "story": "Two temples in St. George"
+    },
+    {
+      "id": "cottonMill",
+      "file": "images/cotton-mill.jpg",
+      "caption": "The old cotton mill, historic photo",
+      "credit": "George A. Grant, public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_abandoned_cotton_mill_at_Washington,_Utah._-_NARA_-_520415.jpg",
+      "story": "The cotton mill town"
+    },
+    {
+      "id": "desertGarden",
+      "file": "images/desert-garden.jpg",
+      "caption": "Red Hills Desert Garden by day",
+      "credit": "Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Red_Hills_Desert_Garden_kz01.jpg"
+    }
+  ],
+  "favorites": []
 }
